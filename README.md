@@ -1,8 +1,8 @@
 # AI Stocks or Bitcoin: One Line, One Year Out
 
-[![make.fun bounty u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b](https://img.shields.io/badge/make.fun-u--bryanphan--ai--stocks--or--bitcoin--one--line--one--year--out--c498642b-blue)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
-[![prize $2.01 / 10 places](https://img.shields.io/badge/prize-%242.01%20%2F%2010%20places-green)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
-[![entry 150 of 180 characters](https://img.shields.io/badge/entry-150%2F180%20characters-orange)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
+![make.fun competition](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b.svg)
+![make.fun rank](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/lixiong8703/ai-stocks-dec21b/rank.svg)
+![make.fun reward](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/lixiong8703/ai-stocks-dec21b/reward.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
 
 Entry for the make.fun bounty
 [u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b):
